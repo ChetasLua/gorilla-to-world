@@ -1,0 +1,6 @@
+{
+  "name": "from-stone-to-world",
+  "private": true,
+  "type": "module",
+  "description": "A 30-second film rendered live in the browser with three.js and plain JavaScript. Build tools live in tools/."
+}

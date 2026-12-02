@@ -1,0 +1,7 @@
+tools/node_modules/
+tools/.gpu.lock
+dist/
+qa/
+src/_worker.js
+*.wav
+.DS_Store

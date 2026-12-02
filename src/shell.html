@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From Stone to World</title>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;color:#e9e6e1;font:500 13px/1.4 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+#stage{position:fixed;inset:0;display:grid;place-items:center;cursor:pointer}
+canvas#c{display:block;width:min(100vw,calc(100vh*16/9));height:auto;aspect-ratio:16/9;background:#000}
+#ui{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;transition:opacity .35s;opacity:1}
+body.on #ui{opacity:0} body.on #stage{cursor:none}
+#disc{width:84px;height:84px;border-radius:50%;background:rgba(10,9,8,.42);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center;opacity:0;transform:scale(.94);transition:opacity .3s,transform .3s}
+body.ready #disc{opacity:1;transform:none} #disc svg{margin-left:5px}
+#load{position:fixed;left:50%;bottom:12vh;width:220px;margin-left:-110px;height:2px;background:rgba(255,255,255,.14);overflow:hidden} #bar{height:100%;background:#e9e6e1;transform:scaleX(0);transform-origin:0 50%}
+body.ready #load,body.on #load{display:none} #msg{position:fixed;left:0;right:0;bottom:calc(12vh - 34px);text-align:center;opacity:.7} body.ready #msg{display:none} body.on #msg{display:none}
+</style></head>
+<body><div id="stage"><canvas id="c" width="2560" height="1440"></canvas></div><div id="ui"><div id="disc"><svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true"><path d="M1 1 L29 17 L1 33 Z" fill="#f2efe9"/></svg></div></div><div id="load"><div id="bar"></div></div><div id="msg"></div>
+<script>/*__JS__*/</script></body></html>
